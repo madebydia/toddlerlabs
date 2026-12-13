@@ -145,12 +145,12 @@ All activities include: age range (2-3), category, skill focus, messiness level,
 ## Educational Games (10 games)
 
 ### From airplanes.games
-- Landing Path — Fine Motor + Spatial — Ages 3-5 — https://airplanes.games/landing-path.html
-- Takeoff Path — Fine Motor + Spatial — Ages 3-5 — https://airplanes.games/takeoff-path.html
-- Pattern Lab — Pattern Recognition — Ages 3-5 — https://airplanes.games/pattern-lab.html
-- Logic Hangar — Logical Reasoning — Ages 4-5 — https://airplanes.games/logic-hangar.html
-- Flight Path — Problem Solving + Spatial — Ages 3-5 — https://airplanes.games/flight-path.html
-- Cargo Count — Counting + 1:1 Correspondence — Ages 3-5 — https://airplanes.games/cargo-count.html
+- Landing Path — Fine Motor + Spatial — Ages 3-5 — https://mama.dev/airplane-games/landing-path.html
+- Takeoff Path — Fine Motor + Spatial — Ages 3-5 — https://mama.dev/airplane-games/takeoff-path.html
+- Pattern Lab — Pattern Recognition — Ages 3-5 — https://mama.dev/airplane-games/pattern-lab.html
+- Logic Hangar — Logical Reasoning — Ages 4-5 — https://mama.dev/airplane-games/logic-hangar.html
+- Flight Path — Problem Solving + Spatial — Ages 3-5 — https://mama.dev/airplane-games/flight-path.html
+- Cargo Count — Counting + 1:1 Correspondence — Ages 3-5 — https://mama.dev/airplane-games/cargo-count.html
 
 ### From Toddler Labs / madebydia
 - Tiny Terminal — Keyboard + Cause & Effect — Ages 2-5 — https://tiny-terminal.com
