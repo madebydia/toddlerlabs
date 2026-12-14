@@ -144,7 +144,7 @@ All activities include: age range (2-3), category, skill focus, messiness level,
 
 ## Educational Games (10 games)
 
-### From airplanes.games
+### From mama.dev/airplane-games
 - Landing Path — Fine Motor + Spatial — Ages 3-5 — https://mama.dev/airplane-games/landing-path.html
 - Takeoff Path — Fine Motor + Spatial — Ages 3-5 — https://mama.dev/airplane-games/takeoff-path.html
 - Pattern Lab — Pattern Recognition — Ages 3-5 — https://mama.dev/airplane-games/pattern-lab.html
